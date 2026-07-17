@@ -1,0 +1,44 @@
+{
+  "name": "detect-agent-sync",
+  "version": "0.1.0",
+  "description": "Synchronous AI agent environment detection via environment variables.",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "homepage": "https://github.com/aidinabedi/detect-agent-sync",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aidinabedi/detect-agent-sync.git"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "ai-agent",
+    "detection",
+    "environment",
+    "antigravity",
+    "augment",
+    "claude",
+    "cline",
+    "copilot",
+    "codex",
+    "cursor",
+    "devin",
+    "gemini",
+    "goose",
+    "junie",
+    "kiro",
+    "openclaw",
+    "opencode",
+    "pi",
+    "replit"
+  ],
+  "author": "Aidin Abedi",
+  "license": "MIT"
+}
